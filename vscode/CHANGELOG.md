@@ -1,5 +1,20 @@
 # Changelog
 
+## 1.149.0.0
+
+### VS Code 1.149.0
+
+A faster, more capable editor at the core of all your workflows. This week, opt in to smoother scrolling and faster, lighter syntax highlighting, and preview PDFs right in VS Code. When it's time to review, catch hidden secrets with agentic security reviews.
+
+- [Editor performance](https://code.visualstudio.com/updates/v1_149#editor-performance): Try GPU-accelerated rendering for smoother scrolling, and faster syntax highlighting with WebAssembly.
+- [PDF preview](https://code.visualstudio.com/updates/v1_149#preview-pdf-files): Open PDF documents right in VS Code with text search, outline navigation, zoom, and side-by-side diffs in Source Control.
+- [Model routers](https://code.visualstudio.com/updates/v1_149#model-router-configuration-editor-experimental): Create and manage model routers without writing YAML.
+- [Dev Containers](https://code.visualstudio.com/updates/v1_149#agents-in-dev-containers): Reuse your Git credentials, continue editor chats without starting over, and try WSL containers without Docker.
+- [Review changes](https://code.visualstudio.com/updates/v1_149#change-the-base-branch-for-branch-changes): Pick a different base branch for comparing agent work.
+- [Secrets detection](https://code.visualstudio.com/updates/v1_149#detect-secrets-with-security-review-preview): Catch unstructured credentials like passwords with `/security-review`.
+
+[Full release notes](https://code.visualstudio.com/updates/v1_149)
+
 ## 1.148.0.0
 
 ### VS Code 1.148.0
