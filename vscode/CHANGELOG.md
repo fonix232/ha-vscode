@@ -1,5 +1,13 @@
 # Changelog
 
+## 1.149.1.0
+
+### VS Code 1.149.1
+
+The update addresses these [security issues](https://github.com/microsoft/vscode/issues?q=is%3Aissue+is%3Aclosed+milestone%3A1.149.1).
+
+[Full release notes](https://code.visualstudio.com/updates/v1_149)
+
 ## 1.149.0.0
 
 ### VS Code 1.149.0
