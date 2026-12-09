@@ -1,5 +1,26 @@
 # Changelog
 
+## 1.150.0.0
+
+### VS Code 1.150.0
+
+This week, working across folders and repositories no longer requires separate sessions. Keep working from your phone or browser, and give agents the runtime context they need to help diagnose bugs.
+
+<br/>
+
+Join us live on December 15 for [**GitHub Copilot Day**](http://aka.ms/githubcopilotday?referrer=vs-code-release-notes) and see how to use Copilot wherever you work. Watch developers take real coding tasks from idea to merge, see how Copilot Fusion picks the right models for each task, and learn how automations can handle repeat work.
+
+Happy coding!
+
+- [Multi-root workspaces](https://code.visualstudio.com/updates/v1_150#multi-root-workspace-support-experimental): Work across multiple local folders and Git repositories in one Agents window session (Experimental).
+- [Remote sessions (Experimental)](https://code.visualstudio.com/updates/v1_150#model-routers-on-remote-agent-hosts-experimental): Use your own model routers and model API keys across remote agent hosts.
+- [Continue on web or mobile](https://code.visualstudio.com/updates/v1_150#continue-sessions-on-the-web-or-on-your-phone-experimental): Check progress or answer an agent's questions in your browser, or scan a QR code to pick up the session in GitHub Mobile (Experimental).
+- [Debug session context](https://code.visualstudio.com/updates/v1_150#add-debug-session-context-to-chat): Attach a debug session or paused debugger items to chat so an agent can help diagnose a bug without you copying runtime details.
+- [Sandbox profiles](https://code.visualstudio.com/updates/v1_150#sandbox-profiles-for-remote-environments): Reuse sandbox settings across remote agent hosts while applying different rules where needed.
+- [SHA-256 Git repositories](https://code.visualstudio.com/updates/v1_150#support-for-sha-256-repositories): Work with repositories that use SHA-256 commit hashes in Source Control and agent workflows.
+
+[Full release notes](https://code.visualstudio.com/updates/v1_150)
+
 ## 1.149.1.0
 
 ### VS Code 1.149.1
