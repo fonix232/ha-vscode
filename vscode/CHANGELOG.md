@@ -1,5 +1,19 @@
 # Changelog
 
+## 1.151.0.0
+
+### VS Code 1.151.0
+
+This week, keep agent work moving when you switch devices or disconnect, and spend less time writing Markdown syntax.
+
+- [GitHub environments are generally available](https://code.visualstudio.com/updates/v1_151#github-environments-are-generally-available): Share your development machine so you can pick up an agent session from another device or Copilot experience.
+- [Automations (Preview)](https://code.visualstudio.com/updates/v1_151#automations-on-github-environments-preview): Manage recurring tasks remotely or keep scheduled tasks running after all clients disconnect.
+- [Apple container (Experimental)](https://code.visualstudio.com/updates/v1_151#run-dev-containers-with-apple-container-experimental): Run Dev Containers in the Agents window without Docker on Apple silicon Macs.
+- [Custom agent handoffs (Experimental)](https://code.visualstudio.com/updates/v1_151#custom-agent-handoffs-in-the-agent-host-experimental): Move from planning to implementation without starting a new chat by handing off to another custom agent in an Agent Host session.
+- [Markdown editor](https://code.visualstudio.com/updates/v1_151#insert-content-from-the-markdown-editor-gutter): Insert tables, code blocks, and Mermaid diagrams from the gutter, or [edit Mermaid flowcharts directly](https://code.visualstudio.com/updates/v1_151#edit-mermaid-flowcharts-in-the-markdown-editor-experimental) (Experimental).
+
+[Full release notes](https://code.visualstudio.com/updates/v1_151)
+
 ## 1.150.0.0
 
 ### VS Code 1.150.0
