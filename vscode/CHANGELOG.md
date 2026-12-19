@@ -1,5 +1,13 @@
 # Changelog
 
+## 1.151.1.0
+
+### VS Code 1.151.1
+
+The update addresses these [security issues](https://github.com/microsoft/vscode/issues?q=is%3Aissue+is%3Aclosed+milestone%3A1.151.1).
+
+[Full release notes](https://code.visualstudio.com/updates/v1_151)
+
 ## 1.151.0.0
 
 ### VS Code 1.151.0
